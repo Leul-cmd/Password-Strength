@@ -27,3 +27,5 @@ Rating: Weak (1/6)
 - Add at least one uppercase letter
 - Add at least one number
 - Add at least one symbol
+
+Lesson Learned: Without checking length thresholds (8 and 12), a short string with mixed characters can get a higher rating than its length deserves.
