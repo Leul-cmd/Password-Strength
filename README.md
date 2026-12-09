@@ -18,3 +18,12 @@ Choosing strong passwords is easy to put off when feedback is vague or missing. 
 Compile and run with g++:
 g++ -std=c++17 -Wall -Wextra -o password_check main.cpp
 ./password_check "Tr0ub4dor&3!"
+
+## Example Usage
+./password_check "abc"
+Length: 3
+Rating: Weak (1/6)
+- Make the password at least 8 characters long
+- Add at least one uppercase letter
+- Add at least one number
+- Add at least one symbol
